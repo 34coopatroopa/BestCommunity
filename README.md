@@ -4,6 +4,7 @@ SE 3290 team project (Cooper Hoy, Hrushi Bhatt, Marcus Yeung). A clickable, work
 
 > **This is a functional prototype, not a production website.** Login, payments, emails and confirmation numbers are simulated. Use made-up details only; never enter a real card or password.
 
+- **Live site: https://34coopatroopa.github.io/BestCommunity/**
 - Figma: https://www.figma.com/design/cJoQRoYeopofRLN0cSLv3C
 - Built by an AI agent (Claude Code) following `docs/source/opencode_figma_prototype_guide.md`.
 
@@ -69,7 +70,7 @@ python tools/screenshots.py docs/screenshots/desktop 1280
 
 ## Deploy
 
-Static files only: no build step, no environment variables. See `docs/07-deploy-checklist.md`. Upload `index.html`, `css/`, `js/` and `assets/` to any static host (Netlify Drop recommended).
+Deployed with GitHub Pages from branch `main`, root folder. Pushing to `main` redeploys in about a minute. Static files only: no build step, no environment variables. See `docs/07-deploy-checklist.md` and `docs/08-deploy-report.md`.
 
 ## Known limits
 

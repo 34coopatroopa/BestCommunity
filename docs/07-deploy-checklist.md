@@ -1,6 +1,8 @@
-# Step 7 — Deploy checklist (prepared, NOT published)
+# Step 7 — Deploy checklist
 
-The site is ready to deploy as static files. **Nothing has been deployed, pushed or signed up for.** Deploying needs the team's approval and a team member's own account.
+> **Update:** the team approved GitHub Pages and gave the repo URL. Deployed on Dec 3, 2026: see `docs/08-deploy-report.md`.
+
+As written before approval: the site is ready to deploy as static files. **Nothing has been deployed, pushed or signed up for.** Deploying needs the team's approval and a team member's own account.
 
 ## What gets deployed
 
