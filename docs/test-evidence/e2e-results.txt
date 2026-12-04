@@ -1,0 +1,49 @@
+Browser end-to-end test: tests/e2e.js
+Run in: Claude Code built-in browser pane, http://localhost:8000 (python tools/serve.py)
+Run by: the AI agent (Claude Code), after the final visual fixes
+Command (browser console): (await import('./tests/e2e.js')).run()
+
+RESULT: 147 / 147 PASS, 0 FAIL
+
+Group                     Checks  Result
+A. Screens render           22    22 PASS  (S00-S21 each render their Figma H1)
+B. Header/footer            22    22 PASS  (every screen has the shared header + footer links)
+C. Figma links              53    53 PASS  (every ->Sxx link from Figma layer names, by link or form action)
+D. Validation               10    10 PASS  (empty submit shows errors on S02 S03 S05 S10 S12 S14 S16 S17 S21 S18-card)
+E. Journeys                  7     7 PASS
+F. Data                      8     8 PASS
+G. Accessibility            22    22 PASS  (0 unlabeled inputs, 0 nameless buttons/links, exactly 1 h1)
+H. Filters                   2     2 PASS
+Z. Console                   1     1 PASS  (no JavaScript errors during the run)
+
+Journeys (E)
+PASS 1 Book an event package        S00>S04>S05>S08>S18>S19>S20
+PASS 2 Register for a class         S00>S09>S10>S18>S19
+PASS 3 Request home care            S01>S11>S12>S19
+PASS 4 Request a ride               S01>S13>S14>S18>S19
+PASS 5 Volunteer                    S00>S15>S16>S19
+PASS 6 Donate                       S00>S17>S18>S19
+PASS 7 Create account -> dashboard  S02>S03>S20
+
+Data (F)
+PASS Confirmation reference appears on dashboard (BCS-2026-#####)
+PASS Payment appears in Payments & donations
+PASS No card number stored in localStorage
+PASS Package total matches Figma ($4,382.25 / deposit $1,095.56)
+PASS Class total matches Figma ($60.00)
+PASS Ride total matches Figma ($4.00)
+PASS Equipment subtotal matches Figma ($315.00)
+PASS Catering estimate matches Figma ($3,540.00)
+
+Validation errors shown on empty submit (D)
+S02 2, S03 6, S05 2, S10 3, S12 7, S14 4, S16 7, S17 2, S21 3, S18 card 5
+
+Filters (H)
+PASS S01 Outreach filter shows 2 services
+PASS S09 Free filter shows 3 classes
+
+Figma links checked (C), all PASS
+S00->S01 S04 S06 S07 S08 S09 S11 S13 S15 S17 | S01->S04 S06 S07 S08 S09 S11 S13 S15 S17
+S02->S03, S20 | S03->S02, S20 | S04->S05, S08 | S05->S08, S18 | S06->S08, S18 | S07->S08, S18
+S08->S04, S06, S07, S18 | S09->S10 | S10->S18, S19 | S11->S12 | S12->S19 | S13->S14 | S14->S18
+S15->S02, S16 | S16->S19 | S17->S18 | S18->S19 | S19->S00, S20 | S20->S00, S01, S15 | S21->S19

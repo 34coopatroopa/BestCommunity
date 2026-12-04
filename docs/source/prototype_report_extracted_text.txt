@@ -1,0 +1,403 @@
+
+=====PAGE1=====
+SE 3290 · SOFTWARE PROJECT MANAGEMENT · MAIN PROJECT
+Best Community Service
+Clickable Prototype
+User-facing screens for the Best Community Service non-profit website, built in Figma.
+Team
+Cooper Hoy, Hrushi Bhatt, Marcus Yeung
+Customer
+Best Community Service (represented by the SE 3290 instructor)
+Deliverable
+Working prototype, screen hierarchy, screen descriptions, screenshots
+Screens
+22 (S00–S21)
+Date
+October 29, 2026
+Prototype
+Open the Figma prototype
+
+=====PAGE2=====
+1. Team contribution matrix
+All three team members contributed equally to every task. ✓ = contributed.
+Task
+Cooper Hoy
+Hrushi Bhatt
+Marcus Yeung
+Requirements and screen list
+✓
+✓
+✓
+Screen hierarchy (WBS) and navigation map
+✓
+✓
+✓
+Home, services, and account screens (S00–S03, S20)
+✓
+✓
+✓
+Event screens (S04–S08)
+✓
+✓
+✓
+Class, home care, and ride screens (S09–S14)
+✓
+✓
+✓
+Volunteer, donate, payment, and other screens (S15–S19, S21)
+✓
+✓
+✓
+Prototype linking and testing
+✓
+✓
+✓
+Report, screenshots, and descriptions
+✓
+✓
+✓
+Overall share of work
+33⅓%
+33⅓%
+33⅓%
+2. Working link to the prototype
+Prototype (clickable):
+https://www.figma.com/proto/cJoQRoYeopofRLN0cSLv3C/Best-Community-Service-%E2%80%93-Prototype?node-id=3-
+2&starting-point-node-id=3%3A2
+Design file:
+https://www.figma.com/design/cJoQRoYeopofRLN0cSLv3C
+The prototype starts on 
+S00 Home
+. Every button, card, and menu item that names another screen is clickable. The header
+(Home, Services, Volunteer, Donate, About, Log in) and footer links work on every screen, so any screen can reach any other in
+two clicks or fewer.
+The prototype shows only the user-facing side of the system, as the assignment requires. Server-side screens (staff and admin
+tools) and stored data are not included; forms show sample entries.
+3. Main user flows
+Flow
+Screens
+Book an event package
+S00 → S04 → S05 → S08 → S18 → S19 → S20
+Register for a class
+S00 → S09 → S10 → S18 → S19
+Request home care
+S01 → S11 → S12 → S19
+Request a ride
+S01 → S13 → S14 → S18 → S19
+Volunteer
+S00 → S15 → S16 → S19
+Donate
+S00 → S17 → S18 → S19
+Create an account and view the dashboard
+S02 → S03 → S20
+
+=====PAGE3=====
+4. Screen hierarchy (WBS)
+Each prototype screen has a screen ID (S00–S21) that matches its frame name in Figma and its screenshot in Section 6.
+Best Community Service prototype (user-facing screens)
+1 Home and navigation
+1.1 
+S00
+ Home
+1.2 Global header on every screen: Home, Services, Volunteer, Donate, About, Log in
+1.3 Global footer on every screen: links to main services and get-involved pages
+2 Account
+2.1 
+S02
+ Log In
+2.2 
+S03
+ Create Account
+2.3 
+S20
+ My Dashboard
+3 Services
+3.1 
+S01
+ Services
+3.2 Event services
+3.2.1 
+S04
+ Event Spaces
+3.2.1.1 
+S05
+ Book a Space
+3.2.2 
+S06
+ Equipment Rental
+3.2.3 
+S07
+ Catering
+3.2.4 
+S08
+ Event Package Builder
+3.3 Classes
+3.3.1 
+S09
+ Classes
+3.3.1.1 
+S10
+ Class Registration
+3.4 Home care
+3.4.1 
+S11
+ Home Care
+3.4.1.1 
+S12
+ Home Care Request
+3.5 Shuttle and rides
+3.5.1 
+S13
+ Shuttle & Rides
+3.5.1.1 
+S14
+ Ride Request
+4 Get involved
+4.1 
+S15
+ Volunteer Opportunities
+4.1.1 
+S16
+ Volunteer Application
+4.2 
+S17
+ Donate
+5 Shared screens
+5.1 
+S18
+ Checkout & Payment
+5.2 
+S19
+ Confirmation
+5.3 
+S21
+ About & Contact
+
+=====PAGE4=====
+5. Screen descriptions
+ID
+Screen
+One-line description
+Links to
+S00
+Home
+Landing page with quick links to every service, this week's classes and
+events, and calls to volunteer or donate.
+S01, S04, S06–S09, S11,
+S13, S15, S17
+S01
+Services
+Lists all nine services with type (in-house, outreach, get involved), fee,
+and a link to each detail page.
+S04, S06–S09, S11, S13,
+S15, S17
+S02
+Log In
+Email and password login for clients, volunteers, and donors, with a
+link to create an account.
+S20, S03
+S03
+Create Account
+Registration form that collects contact details and whether the user
+wants to use services, volunteer, or donate.
+S20, S02
+S04
+Event Spaces
+Shows the main hall, garden pavilion, and meeting room with capacity,
+price, and a monthly availability calendar.
+S05, S08
+S05
+Book a Space
+Booking form for event type, date, times, and guests, with a fee,
+deposit, and cancellation summary.
+S18, S08
+S06
+Equipment Rental
+Catalog of tables, chairs, AV, linens, and staging with quantity pickers,
+rental dates, and pickup or delivery.
+S18, S08
+S07
+Catering
+Four menu packages with dietary options and a per-guest quote
+request form.
+S18, S08
+S08
+Event Package Builder
+Combines a space, equipment, and catering into one review with a
+package discount and a single payment.
+S04, S06, S07, S18
+S09
+Classes
+Spanish, arts and crafts, and painting classes with schedule, volunteer
+instructor, seats left, and fee.
+S10
+S10
+Class Registration
+Student details and supply choice for a class, with the total fee and an
+option to request a fee waiver.
+S18, S19
+S11
+Home Care
+Explains home care services for elderly and handicapped neighbors,
+eligibility, fees, and how a request works.
+S12
+S12
+Home Care Request
+Request form for the care recipient, type of help, preferred days and
+times, and free-care eligibility.
+S19
+S13
+Shuttle & Rides
+Describes ride types, service area and hours, and fares, including
+reduced and accessible options.
+S14
+S14
+Ride Request
+Trip form for pickup, destination, date, return time, accessible vehicle,
+and weekly repeat, with the fare.
+S18
+S15
+Volunteer Opportunities
+Shows the four volunteer roles with time commitment and
+requirements, and the steps to get started.
+S16, S02
+S16
+Volunteer Application
+Application form for contact details, roles of interest, available days,
+skills, and background-check consent.
+S19
+S17
+Donate
+One-time or monthly gift form with preset amounts, designation,
+anonymous giving, and donor-wall opt-in.
+S18
+S18
+Checkout & Payment
+Shared payment screen with card, bank, or in-person options, an order
+summary, and a fee-waiver request.
+S19
+S19
+Confirmation
+Confirms any request, booking, payment, or application with a
+reference number and next steps.
+S20, S00
+S20
+My Dashboard
+Logged-in view of upcoming bookings, classes, rides, and care, plus
+payments, donations, and volunteer status.
+S01, S00, S15
+S21
+About & Contact
+Mission and values, address, hours, phone, map, and a contact form.
+S19
+Header and footer links on every screen are not repeated in the “Links to” column.
+
+=====PAGE5=====
+6. Screenshots
+S00 · Home
+Landing page with quick links to every service, this week's classes and events, and calls to volunteer or donate.
+
+=====PAGE6=====
+6. Screenshots
+S01 · Services
+Lists all nine services with type (in-house, outreach, get involved), fee, and a link to each detail page.
+
+=====PAGE7=====
+6. Screenshots
+S02 · Log In
+Email and password login for clients, volunteers, and donors, with a link to create an account.
+
+=====PAGE8=====
+6. Screenshots
+S03 · Create Account
+Registration form that collects contact details and whether the user wants to use services, volunteer, or donate.
+
+=====PAGE9=====
+6. Screenshots
+S04 · Event Spaces
+Shows the main hall, garden pavilion, and meeting room with capacity, price, and a monthly availability calendar.
+
+=====PAGE10=====
+6. Screenshots
+S05 · Book a Space
+Booking form for event type, date, times, and guests, with a fee, deposit, and cancellation summary.
+
+=====PAGE11=====
+6. Screenshots
+S06 · Equipment Rental
+Catalog of tables, chairs, AV, linens, and staging with quantity pickers, rental dates, and pickup or delivery.
+
+=====PAGE12=====
+6. Screenshots
+S07 · Catering
+Four menu packages with dietary options and a per-guest quote request form.
+
+=====PAGE13=====
+6. Screenshots
+S08 · Event Package Builder
+Combines a space, equipment, and catering into one review with a package discount and a single payment.
+
+=====PAGE14=====
+6. Screenshots
+S09 · Classes
+Spanish, arts and crafts, and painting classes with schedule, volunteer instructor, seats left, and fee.
+
+=====PAGE15=====
+6. Screenshots
+S10 · Class Registration
+Student details and supply choice for a class, with the total fee and an option to request a fee waiver.
+
+=====PAGE16=====
+6. Screenshots
+S11 · Home Care
+Explains home care services for elderly and handicapped neighbors, eligibility, fees, and how a request works.
+
+=====PAGE17=====
+6. Screenshots
+S12 · Home Care Request
+Request form for the care recipient, type of help, preferred days and times, and free-care eligibility.
+
+=====PAGE18=====
+6. Screenshots
+S13 · Shuttle & Rides
+Describes ride types, service area and hours, and fares, including reduced and accessible options.
+
+=====PAGE19=====
+6. Screenshots
+S14 · Ride Request
+Trip form for pickup, destination, date, return time, accessible vehicle, and weekly repeat, with the fare.
+
+=====PAGE20=====
+6. Screenshots
+S15 · Volunteer Opportunities
+Shows the four volunteer roles with time commitment and requirements, and the steps to get started.
+
+=====PAGE21=====
+6. Screenshots
+S16 · Volunteer Application
+Application form for contact details, roles of interest, available days, skills, and background-check consent.
+
+=====PAGE22=====
+6. Screenshots
+S17 · Donate
+One-time or monthly gift form with preset amounts, designation, anonymous giving, and donor-wall opt-in.
+
+=====PAGE23=====
+6. Screenshots
+S18 · Checkout & Payment
+Shared payment screen with card, bank, or in-person options, an order summary, and a fee-waiver request.
+
+=====PAGE24=====
+6. Screenshots
+S19 · Confirmation
+Confirms any request, booking, payment, or application with a reference number and next steps.
+
+=====PAGE25=====
+6. Screenshots
+S20 · My Dashboard
+Logged-in view of upcoming bookings, classes, rides, and care, plus payments, donations, and volunteer status.
+
+=====PAGE26=====
+6. Screenshots
+S21 · About & Contact
+Mission and values, address, hours, phone, map, and a contact form.
